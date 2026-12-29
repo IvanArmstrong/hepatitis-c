@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.20)
 set(CMAKE_C_STANDARD 99)
 project(hepatitis-c)
 
-add_library(hepc STATIC include/hepc.h)
+add_library(hepc STATIC src/hepc.c)
 
 target_include_directories(hepc PUBLIC platform/windows)
 
