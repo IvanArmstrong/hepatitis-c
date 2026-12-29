@@ -1,2 +1,2 @@
 # HEPATITIS C #
-## A C++ STD-flavored utility library, but for C ##
+A `std::` flavored utility library, but for C
