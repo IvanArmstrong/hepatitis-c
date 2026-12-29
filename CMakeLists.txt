@@ -11,3 +11,5 @@ target_include_directories(hepc PUBLIC
 )
 
 target_compile_definitions(hepc PUBLIC hepc_BUILD_DLL)
+
+add_subdirectory(examples)
